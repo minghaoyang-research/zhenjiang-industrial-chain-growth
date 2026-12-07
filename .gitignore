@@ -18,6 +18,8 @@ reference/*
 evidence/*
 !evidence/public_figures.csv
 !evidence/sources.csv
+!evidence/disclosure_matrix.csv
+!evidence/policy_documents.csv
 
 # R and renv
 .Rhistory

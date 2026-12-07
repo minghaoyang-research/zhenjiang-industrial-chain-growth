@@ -7,6 +7,7 @@ meike,group,net_profit,2023,106500.42,10k_yuan,P,1-1-27,发行人报告期内主
 meike,group,main_business_gross_margin,2022,12.13,pct,P,1-1-32,毛利率波动风险
 meike,group,electricity,2021,41175.92,10k_kwh,P,1-1-164,主要能源采购及价格变动情况
 meike,group,electricity,2022,105108.74,10k_kwh,P,1-1-164,主要能源采购及价格变动情况
+meike,group,ingot_output_own,2021,6.30,gw,P,1-1-157,单晶硅棒的产能、产量及销量情况
 meike,group,ingot_output_own,2022,16.53,gw,P,1-1-157,单晶硅棒的产能、产量及销量情况
 meike,group,wafer_output_own,2021,4.10,gw,P,1-1-158,单晶硅片的产能、产量及销量情况
 meike,group,wafer_outsourced_processing,2021,1.84,gw,P,1-1-158,单晶硅片的产能、产量及销量情况
@@ -124,3 +125,31 @@ cecep_zj,company,discharge_fluoride,2023_annual_report,1.88,t_per_a,AR23,49,行�
 cecep_zj,company,approved_fluoride,2023_annual_report,4.114,t_per_a,AR23,49,行业排放标准及生产经营活动中涉及的污染物排放的具体情况
 cecep_zj,company,discharge_suspended_solids,2023_annual_report,0.87,t_per_a,AR23,49,行业排放标准及生产经营活动中涉及的污染物排放的具体情况
 cecep_zj,company,approved_suspended_solids,2023_annual_report,17.776,t_per_a,AR23,49,行业排放标准及生产经营活动中涉及的污染物排放的具体情况
+cecep_zj,company_esg,output_value_revenue,2021,275308.9964,10k_yuan,ESG24,62,能源节约与生态环境保护主要指标完成情况
+cecep_zj,company_esg,output_value_revenue,2022,546262.6730,10k_yuan,ESG24,62,能源节约与生态环境保护主要指标完成情况
+cecep_zj,company_esg,energy_consumption_total,2021,8051,tce,ESG24,62,能源节约与生态环境保护主要指标完成情况
+cecep_zj,company_esg,energy_consumption_total,2022,9036,tce,ESG24,62,能源节约与生态环境保护主要指标完成情况
+cecep_zj,company_esg,energy_per_output_value_revenue,2021,0.0292,tce_per_10k_yuan,ESG24,62,能源节约与生态环境保护主要指标完成情况
+cecep_zj,company_esg,energy_per_output_value_revenue,2022,0.0165,tce_per_10k_yuan,ESG24,62,能源节约与生态环境保护主要指标完成情况
+cecep_zj,company_esg,co2_emissions,2021,51486,tonnes,ESG24,62,能源节约与生态环境保护主要指标完成情况
+cecep_zj,company_esg,co2_emissions,2022,42606,tonnes,ESG24,62,能源节约与生态环境保护主要指标完成情况
+cecep_zj,company_esg,electricity_use_tce,2022,8904,tce,ESG24,68,重点用能和碳排放考核目标完成情况
+cecep_zj,company_esg,comprehensive_energy_kpi,2022,9511,tce,ESG24,78,ESG关键绩效表（环境指标披露项）
+cecep_zj,gaoyou_subsidiary,net_profit,2021,0,yuan,AR21,30,报告期内取得和处置子公司的情况
+cecep_zj,gaoyou_subsidiary,net_profit,2022,-532354.39,yuan,AR22,26,报告期内取得和处置子公司的情况
+cecep_zj,company_esg,electricity_use,2022,7244.9,10k_kwh,ESG24,68,重点用能和碳排放考核目标完成情况
+cecep_zj,company_esg,purchased_electricity,2022,7321,10k_kwh,ESG24,78,ESG关键绩效表（环境指标披露项）
+cecep_zj,company_esg,solar_electricity_consumed,2022,417,10k_kwh,ESG24,78,ESG关键绩效表（环境指标披露项）
+cecep_zj,company_esg,carbon_emissions_kpi,2022,44604,tonnes_co2e,ESG24,78,ESG关键绩效表（环境指标披露项）
+cecep_zj,company,expected_saving_electricity_cooling_pump,per_year,24.29,10k_kwh,AR22,47,在报告期内为减少其碳排放所采取的措施及效果
+cecep_zj,company,expected_saving_co2_cooling_pump,per_year,190,tonnes,AR22,47,在报告期内为减少其碳排放所采取的措施及效果
+cecep_zj,company,expected_saving_electricity_air_dryer,per_year,52.5,10k_kwh,AR22,47,在报告期内为减少其碳排放所采取的措施及效果
+cecep_zj,company,expected_saving_co2_air_dryer,per_year,400,tonnes,AR22,47,在报告期内为减少其碳排放所采取的措施及效果
+official,national_grid,emission_factor_replaced,2021_2022,0.6101,t_per_mwh,MEE22,,二、（二）及三、（二）
+official,national_grid,emission_factor,2021_2022,0.5810,t_per_mwh,MEE22,,二、（二）及三、（二）
+official,national_grid_power_sector,emission_factor,2022,0.5703,t_per_mwh,MEE23,,一、（四）组织报送年度温室气体排放报告
+official,national,electricity_factor,2022,0.5366,t_per_mwh,MEE24,,表1 2022年全国电力平均二氧化碳排放因子
+official,east_china,electricity_factor,2022,0.5617,t_per_mwh,MEE24,,表2 2022年区域电力平均二氧化碳排放因子
+official,jiangsu,electricity_factor,2022,0.5978,t_per_mwh,MEE24,,表3 2022年省级电力平均二氧化碳排放因子
+official,national_excluding_traded_non_fossil,electricity_factor,2022,0.5856,t_per_mwh,MEE24,,表4 2022年全国电力平均二氧化碳排放因子（不包括市场化交易的非化石能源电量）
+official,national_fossil,electricity_factor,2022,0.8325,t_per_mwh,MEE24,,表5 2022年全国化石能源电力二氧化碳排放因子
