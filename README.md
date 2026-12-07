@@ -2,6 +2,9 @@
 
 Industrial growth, production networks and environmental accounting, 2021–2022
 
+Minghao Yang<br>
+MA (Hons) Sociology, First Class Honours, University of Edinburgh
+
 This study asks two questions about the growth of Zhenjiang's new-power equipment chain in 2022. The first is how widely the growth was shared among the 254 firms on the chain's register, which the city's monitoring data record firm by firm. The second is what a local growth figure of this kind records about the production behind it and the environmental pressures that came with that production, which I examine through the public filings of the two firms that account for most of the increase.
 
 The growth figure and the activity behind it are recorded on different boundaries. The register adds up the taxable sales booked by firms registered in the city. The goods behind those sales may have been made at the firm's own plant, at a subsidiary in another province or by other firms, and the electricity, emissions and discharges that came with them are reported, if at all, for a company, a corporate group or a discharge outlet, over periods that are not always stated.
@@ -75,5 +78,3 @@ The code was run with R 4.4.3 on macOS, with package versions pinned by renv, an
 - MacKenzie, D. (2008) ‘Making things the same: gases, emission rights and the politics of carbon markets’, *Insights* (Institute of Advanced Study, Durham University), 1(6). Available at: https://www.iasdurham.org/wp-content/uploads/2021/03/Mackenzie_Making-Things-the-Same-Gases-Emission-Rights-and-the-Politics-of-Carbon-Markets.pdf (Accessed: 7 December 2026). A version was also published in 2009 in *Accounting, Organizations and Society*, 34(3–4), pp. 440–455. Available at: https://doi.org/10.1016/j.aos.2008.02.004.
 - Zhang, W. (2022) ‘光伏产业链价格迎来拐点 [Photovoltaic industry chain prices reach a turning point]’, *中国电子报* [China Electronics News], 30 December, p. 8. Available at: https://epaper.cena.com.cn/oldpaper/content/2022-12/30/content_763546.htm (Accessed: 1 November 2026).
 - Zhu, J. and Yang, C. (2023) ‘镇江“双碳八大行动”调优能源结构 [Zhenjiang’s eight “dual carbon” actions optimise its energy structure]’, *镇江日报* [Zhenjiang Daily], 11 January. Available at: https://jsnews.jschina.com.cn/zj/a/202301/t20230111_3143509.shtml (Accessed: 1 November 2026).
-
-Minghao Yang, December 2026
